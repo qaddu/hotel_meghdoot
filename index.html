@@ -43,7 +43,7 @@
         "latitude": 29.6560028,
         "longitude": 80.0365682
       },
-      "telephone": "+91-98765-43210",
+      "telephone": "+91-72487-93026",
       "email": "hotelmeghdootandrestaurant@gmail.com",
       "priceRange": "₹₹",
       "amenityFeature": [
@@ -376,7 +376,7 @@
             transition: background-color 0.38s ease, box-shadow 0.38s ease, padding 0.38s ease, border-color 0.38s ease;
         }
 
-      /* Large logo in the Hero section with slight upper spacing */
+        /* Large logo in the Hero section with slight upper spacing */
         .nav-logo-img {
             transform: translateY(6px) scale(1.75);
             transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
@@ -396,10 +396,10 @@
             padding-top: 0.45rem;
             padding-bottom: 0.45rem;
         }
-      #main-navbar.scrolled .nav-logo-img {
+        #main-navbar.scrolled .nav-logo-img {
             transform: translateY(0) scale(1.2);
         }
-        
+
         /* Dropdown Animation */
         .nav-dropdown-menu {
             opacity: 0;
@@ -424,12 +424,12 @@
     if (sessionStorage.getItem('meghdoot_intro_seen')) {
         document.documentElement.classList.add('skip-intro');
     }
-</script>
-<style>
-    .skip-intro #preloader-curtain {
-        display: none !important;
-    }
-</style>
+    </script>
+    <style>
+        .skip-intro #preloader-curtain {
+            display: none !important;
+        }
+    </style>
 
 </head>
 <body class="antialiased selection:bg-terracotta selection:text-white preloader-active">
@@ -467,15 +467,15 @@
     <header id="main-navbar" class="fixed top-0 left-0 right-0 z-50 py-5 px-4 sm:px-6 lg:px-10 text-white">
         <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
 
-           <!-- Custom Brand Logo (logo_image.png) -->
-<a href="#home" class="flex items-center group shrink-0 h-11 sm:h-12" aria-label="Hotel Meghdoot & Restaurant Home">
-   <img src="logo_image.png" alt="Hotel Meghdoot & Restaurant" class="nav-logo-img h-11 sm:h-12 w-auto object-contain origin-left">
-</a>
+            <!-- Custom Brand Logo (logo_image.png) -->
+            <a href="#home" class="flex items-center group shrink-0 h-11 sm:h-12" aria-label="Hotel Meghdoot & Restaurant Home">
+                <img src="logo_image.png" alt="Hotel Meghdoot & Restaurant" class="nav-logo-img h-11 sm:h-12 w-auto object-contain origin-left">
+            </a>
 
             <!-- Desktop Center Navigation -->
             <nav class="hidden xl:flex items-center gap-7 text-[13px] font-medium tracking-wide text-white/95" aria-label="Main Navigation">
                 <a href="#home" class="nav-link-draw hover:text-gold-light transition-colors py-2">Home</a>
-                <a href="about.html"nav-link-draw hover:text-gold-light transition-colors py-2">About Us</a>
+                <a href="about.html" class="nav-link-draw hover:text-gold-light transition-colors py-2">About Us</a>
 
                 <!-- Facility Interactive Dropdown -->
                 <div class="relative nav-dropdown-wrapper" id="facility-dropdown-wrapper">
@@ -513,7 +513,7 @@
                 <a href="landofait.html" class="nav-link-draw hover:text-gold-light transition-colors py-2">Land of Faith</a>
                 <a href="rasoi.html" class="nav-link-draw hover:text-gold-light transition-colors py-2">Pahadi Rasoi</a>
                 <a href="#gallery" class="nav-link-draw hover:text-gold-light transition-colors py-2">Gallery</a>
-               <a href="contact.html"nav-link-draw hover:text-gold-light transition-colors py-2">Contact Us</a>
+                <a href="contact.html" class="nav-link-draw hover:text-gold-light transition-colors py-2">Contact Us</a>
             </nav>
 
             <!-- Right Actions: Book Now + Mobile Menu Trigger -->
@@ -566,7 +566,7 @@
                 </button>
                 <a href="tel:+917248793026" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg border border-gold/30 text-xs text-white/90 hover:bg-white/10 transition-colors">
                     <i data-lucide="phone" class="w-3.5 h-3.5 text-gold"></i>
-                    <span>+91 98765 43210</span>
+                    <span>+91 72487 93026</span>
                 </a>
             </div>
         </div>
@@ -1222,7 +1222,7 @@
         </section>
 
         <!-- ===================================================================== -->
-       <!-- 9. FACILITY — EXPLORE UTTARAKHAND (3-COLUMN PHOTO CARD LAYOUT)        -->
+        <!-- 9. FACILITY — EXPLORE UTTARAKHAND (3-COLUMN PHOTO CARD LAYOUT)        -->
         <!-- ===================================================================== -->
         <section id="explore-uttarakhand" class="py-20 lg:py-28 bg-sand">
             <div class="max-w-7xl mx-auto px-6 lg:px-10">
@@ -1439,7 +1439,7 @@
 
         <style>
 
-            /* ============================================================= */
+        /* ============================================================= */
         /* EXPLORE UTTARAKHAND — AMBIENT (NORMAL) & HOVER ANIMATIONS     */
         /* ============================================================= */
 
@@ -1538,7 +1538,6 @@
         #tours-grid .tour-card.filter-pop {
             animation: tourCardPop 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
         }
-
 
         </style>
 
@@ -1654,7 +1653,6 @@
             </div>
         </section>
 
-        <!-- ===================================================================== -->
         <!-- ===================================================================== -->
         <!-- 12. CONTACT US & LOCATION HUB (RESPONSIVE & BALANCED PADDING)         -->
         <!-- ===================================================================== -->
@@ -1807,7 +1805,6 @@
     </main>
 
     <!-- ===================================================================== -->
-   <!-- ===================================================================== -->
     <!-- MULTI-COLUMN FOOTER (MASTER SYSTEM — UPDATED LINKS & PHONE NUMBERS)   -->
     <!-- ===================================================================== -->
     <footer class="bg-pine text-white/80 pt-16 pb-8 border-t border-gold/25">
@@ -1898,16 +1895,18 @@
     </footer>
 
     <!-- ===================================================================== -->
-    <!-- FLOATING WHATSAPP & BACK-TO-TOP BUTTONS                               -->
+    <!-- FLOATING WHATSAPP (ACTUAL ICON) & BACK-TO-TOP BUTTONS                 -->
     <!-- ===================================================================== -->
     <div class="fixed bottom-6 right-5 z-[60] flex flex-col items-end gap-3">
         <button type="button" id="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="w-11 h-11 rounded-full bg-pine/95 hover:bg-terracotta text-gold-light hover:text-white border border-gold/40 shadow-xl flex items-center justify-center opacity-0 pointer-events-none translate-y-4 transition-all duration-300" aria-label="Back to top">
             <i data-lucide="chevron-up" class="w-5 h-5"></i>
         </button>
 
-        <a href="https://wa.me/919876543210?text=Hello%20Hotel%20Meghdoot%20Gangolihat%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay%2C%20banquet%2C%20or%20tour." target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 bg-[#1F6E43] hover:bg-[#175533] text-white px-4 py-3 rounded-full shadow-2xl border border-white/20 transition-all duration-300" aria-label="Chat on WhatsApp">
-            <i data-lucide="message-circle" class="w-5 h-5 shrink-0"></i>
-            <span class="hidden sm:inline text-xs font-semibold tracking-wide">WhatsApp Desk</span>
+        <a href="https://wa.me/917248793026?text=Hello%20Hotel%20Meghdoot%20Gangolihat%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay%2C%20banquet%2C%20or%20tour." target="_blank" rel="noopener noreferrer" class="group flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white pl-3.5 pr-4 py-3 rounded-full shadow-[0_10px_28px_-6px_rgba(37,211,102,0.65)] ring-2 ring-white/40 hover:scale-105 transition-all duration-300" aria-label="Chat on WhatsApp">
+            <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16.004 2.667C8.636 2.667 2.667 8.636 2.667 16c0 2.353.614 4.648 1.78 6.667L2.667 29.333l6.854-1.797A13.274 13.274 0 0 0 16.004 29.333c7.364 0 13.329-5.969 13.329-13.333S23.368 2.667 16.004 2.667zm0 24.444a11.06 11.06 0 0 1-5.643-1.547l-.405-.24-4.067 1.066 1.086-3.964-.264-.42a11.06 11.06 0 0 1-1.698-5.906c0-6.113 4.974-11.088 11.091-11.088 2.962 0 5.746 1.154 7.84 3.249a11.018 11.018 0 0 1 3.247 7.839c0 6.114-4.973 11.011-11.187 11.011zm6.082-8.303c-.333-.167-1.972-.973-2.278-1.084-.306-.111-.528-.167-.75.167-.222.333-.861 1.084-1.056 1.306-.194.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.654-.991-.884-1.66-1.976-1.855-2.309-.194-.333-.021-.514.146-.68.15-.149.333-.389.5-.583.167-.194.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.271-.65-.546-.562-.75-.572l-.639-.011c-.222 0-.583.083-.889.417-.306.333-1.167 1.139-1.167 2.778s1.195 3.223 1.361 3.445c.167.222 2.351 3.59 5.696 5.034.796.344 1.417.549 1.901.703.799.254 1.526.218 2.101.132.641-.096 1.972-.806 2.25-1.584.278-.778.278-1.445.194-1.584-.083-.139-.306-.222-.639-.389z"/>
+            </svg>
+            <span class="hidden sm:inline text-xs font-bold tracking-wide">WhatsApp</span>
         </a>
     </div>
 
@@ -2092,7 +2091,7 @@
         </div>
     </div>
 
-   <!-- ===================================================================== -->
+    <!-- ===================================================================== -->
     <!-- CLEAN, BUG-FREE INTERACTIVE JAVASCRIPT                                -->
     <!-- ===================================================================== -->
     <script>
@@ -2170,7 +2169,7 @@
             } catch (err) {
                 setInlineStatus(
                     statusEl,
-                    'We could not send your enquiry right now due to a network issue. Please try again in a moment or reach us directly at +91 98765 43210.',
+                    'We could not send your enquiry right now due to a network issue. Please try again in a moment or reach us directly at +91 72487 93026.',
                     true
                 );
                 showToast('Unable to send enquiry right now. Please check your connection and try again.', true);
